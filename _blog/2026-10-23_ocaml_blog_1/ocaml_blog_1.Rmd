@@ -12,7 +12,7 @@ date:  10-23-2026
 base_url: https://jyoti-bhogal.github.io/about-me/
 twitter:
   creator: "@Jyoti_Bhogal1"
-categories: [OCaml, Open Source Software, Open Data, Open Science, Free Software, Software, Functional Programming, Geospatial, Research Software, Meta data, Outreachy] 
+categories: [OCaml, Open Source Software, Open Data, Open Science, Free Software, Software, Functional Programming, Geospatial, Research Software, Meta data] 
 output:
   distill::distill_article:
 ---
@@ -34,7 +34,7 @@ klippy::klippy(
 
 ![Photo by <a href="https://unsplash.com/@hbsun2013?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Hongbin</a> on <a href="https://unsplash.com/photos/a-camel-standing-in-the-middle-of-a-desert-heNpLRaLDNw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>](hongbin-heNpLRaLDNw-unsplash.jpg) 
 
-Have you ever opened a new code repository and wondered where to begin? What do all these folders and files mean? Where should I look first? And how do I start contributing?
+Have you ever opened a new code repository and wondered where to begin? What do all these folders and files mean? Where should I look first? And how do I start to contribute?
 
 I had similar questions when I began exploring [OCaml](https://ocaml.org/) and the [geocaml/ocaml-tiff](https://github.com/geocaml/ocaml-tiff) repository.
 
