@@ -51,6 +51,8 @@ For this analysis, I leveraged the NASA Earth Observation data, a publicly acces
 ## Data Analysis in RStudio
 We used the 2616 .netCDF files, one file representing one day. Each file has the daily average value of CO2 stored in grid points formed by the 576 longitude and 361 latitude points. We extracted the data for CO2 present in the form of a matrix of dimension 576 rows and 361 columns. From this matrix, we computed the global average, global north average, and global south average value of CO2, for each day. Thus we created three different time series for these average values from 1 Jan 2015 to 28 Feb 2022. To go a step ahead, we  also converted the CO2 gridded data into a raster object to create a world map.
 
+_Note: The grid with 576 × 361 dimensions is the standard regular latitude-longitude grid used by NASA's MERRA-2 (Modern-Era Retrospective analysis for Research and Applications, Version 2) and GEOS-5 (Goddard Earth Observing System) global atmospheric datasets._
+
 
 ![Essential R packages for this analysis](packages.png)
 
@@ -78,7 +80,7 @@ The resultant maps offer a vivid representation of the evolving values of the As
 
 
 ## Goal 13 and Future Targets
-The Goal 13 of SDGs envisions a 43% reduction in GHG emissions by 2030 starting from 2010, culminating in net-zero emissions by 2050. The above graphs as well as sources reveal CO~2~ levels of approximately 390 ppm in 2010 and 419 ppm in 2023 (Source: [Carbon Dioxide | Vital Signs – Climate Change](https://climate.nasa.gov/vital-signs/carbon-dioxide/#:~:text=Although%20total%20CO2%20is,photosynthesis%20on%20a%20massive%20scale.)),i.e., a 7.5% increase as opposed to the 43% targeted decrease. Indicator 2, reflecting on total GHG emissions, seems to fall short of anticipated targets. Addressing this shortfall requires not only governmental policies but also individual contributions. Transitioning to green fuel vehicles, re-assessing agricultural practices like Stubble burning, increasing vegetation cover, and embracing recycling and reuse initiatives stand as actionable steps towards a sustainable future.
+The Goal 13 of SDGs envisions a 43% reduction in GHG emissions by 2030 starting from 2010, culminating in net-zero emissions by 2050. The above graphs as well as sources reveal CO~2~ levels of approximately 390 ppm in 2010 and 419 ppm in 2023 (Source: [Carbon Dioxide | Vital Signs – Climate Change](https://climate.nasa.gov/vital-signs/carbon-dioxide/#:~:text=Although%20total%20CO2%20is,photosynthesis%20on%20a%20massive%20scale.)), i.e., a 7.5% increase as opposed to the 43% targeted decrease. Indicator 2, reflecting on total GHG emissions, seems to fall short of anticipated targets. Addressing this shortfall requires not only governmental policies but also individual contributions. Transitioning to green fuel vehicles, re-assessing agricultural practices like Stubble burning, increasing vegetation cover, and embracing recycling and reuse initiatives stand as actionable steps towards a sustainable future.
 
 
 ## Some Fun Insight:  Seasonal Fluctuations

@@ -20,8 +20,9 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
+html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -32,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -131,7 +132,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
 <!--/radix_placeholder_rmarkdown_metadata-->
   
   <script type="text/json" id="radix-resource-manifest">
-  {"type":"character","attributes":{},"value":["banner_climate_action.jpg","feb_2022_global_map.png","geospatial_plot_function.png","jan_2015_global_map.png","packages.png","pale_blue_dot_sdg_climate_action_files/anchor-4.2.2/anchor.min.js","pale_blue_dot_sdg_climate_action_files/bowser-1.9.3/bowser.min.js","pale_blue_dot_sdg_climate_action_files/distill-2.2.21/template.v2.js","pale_blue_dot_sdg_climate_action_files/header-attrs-2.25/header-attrs.js","pale_blue_dot_sdg_climate_action_files/header-attrs-2.28/header-attrs.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.min.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.min.map","pale_blue_dot_sdg_climate_action_files/popper-2.6.0/popper.min.js","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy-bundle.umd.min.js","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy-light-border.css","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy.css","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy.umd.min.js","pale_blue_dot_sdg_climate_action_files/webcomponents-2.0.0/webcomponents.js"]}
+  {"type":"character","attributes":{},"value":["banner_climate_action.jpg","feb_2022_global_map.png","geospatial_plot_function.png","jan_2015_global_map.png","packages.png","pale_blue_dot_sdg_climate_action_files/anchor-4.2.2/anchor.min.js","pale_blue_dot_sdg_climate_action_files/bowser-1.9.3/bowser.min.js","pale_blue_dot_sdg_climate_action_files/distill-2.2.21/template.v2.js","pale_blue_dot_sdg_climate_action_files/header-attrs-2.25/header-attrs.js","pale_blue_dot_sdg_climate_action_files/header-attrs-2.28/header-attrs.js","pale_blue_dot_sdg_climate_action_files/header-attrs-2.32/header-attrs.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.min.js","pale_blue_dot_sdg_climate_action_files/jquery-3.6.0/jquery-3.6.0.min.map","pale_blue_dot_sdg_climate_action_files/popper-2.6.0/popper.min.js","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy-bundle.umd.min.js","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy-light-border.css","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy.css","pale_blue_dot_sdg_climate_action_files/tippy-6.2.7/tippy.umd.min.js","pale_blue_dot_sdg_climate_action_files/webcomponents-2.0.0/webcomponents.js"]}
   </script>
   <!--radix_placeholder_navigation_in_header-->
 <meta name="distill:offset" content="../.."/>
@@ -2509,7 +2510,7 @@ d-appendix d-footnote-list a.footnote-backlink {
   color: var(--hover-color, white);
 }</style>
 <!--/radix_placeholder_distill-->
-  <script src="../../site_libs/header-attrs-2.28/header-attrs.js"></script>
+  <script src="../../site_libs/header-attrs-2.32/header-attrs.js"></script>
   <script src="../../site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
   <script src="../../site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="../../site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
@@ -2582,7 +2583,7 @@ d-appendix d-footnote-list a.footnote-backlink {
 
 <div class="d-article">
 <div class="layout-chunk" data-layout="l-body">
-<p><img src="banner_climate_action.jpg" width="100%" style='border:1px solid black;' /></p>
+<p><img src="banner_climate_action.jpg" alt="" width="100%" style='border:1px solid black;' /></p>
 </div>
 <h2 id="introduction">Introduction</h2>
 <p>To foster a sustainable lifestyle globally, the United Nations has established the Sustainable Development Goals (SDGs), a comprehensive framework consisting of 17 targets set to be achieved by 2030. Each goal is accompanied by specific indicators crucial for determining progress and success.</p>
@@ -2600,6 +2601,7 @@ d-appendix d-footnote-list a.footnote-backlink {
 <p>For this analysis, I leveraged the NASA Earth Observation data, a publicly accessible resource catering to a diverse audience, including students, citizen scientists, researchers, academicians, and industries. Using Terminal commands, I downloaded 2616 data files. Each of these files represents a day from January 1, 2015, to February 28, 2022. These files store records of the Assimilated Dry-Air Column Average CO<sub>2</sub> Daily Mean, indexed by latitude and longitude, and are formatted in a .netCDF file. The data download steps drew inspiration from a comprehensive <a href="https://medium.com/@xhl272703370/tutorial-on-how-to-download-multiple-earthdata-urls-78c96df4c1c7">Medium article by Haolin Xiong</a>.</p>
 <h2 id="data-analysis-in-rstudio">Data Analysis in RStudio</h2>
 <p>We used the 2616 .netCDF files, one file representing one day. Each file has the daily average value of CO2 stored in grid points formed by the 576 longitude and 361 latitude points. We extracted the data for CO2 present in the form of a matrix of dimension 576 rows and 361 columns. From this matrix, we computed the global average, global north average, and global south average value of CO2, for each day. Thus we created three different time series for these average values from 1 Jan 2015 to 28 Feb 2022. To go a step ahead, we also converted the CO2 gridded data into a raster object to create a world map.</p>
+<p><em>Note: The grid with 576 × 361 dimensions is the standard regular latitude-longitude grid used by NASA’s MERRA-2 (Modern-Era Retrospective analysis for Research and Applications, Version 2) and GEOS-5 (Goddard Earth Observing System) global atmospheric datasets.</em></p>
 <figure>
 <img src="packages.png" alt="Essential R packages for this analysis" />
 <figcaption aria-hidden="true">Essential R packages for this analysis</figcaption>
@@ -2623,7 +2625,7 @@ d-appendix d-footnote-list a.footnote-backlink {
 <figcaption aria-hidden="true">Feb 2022: Average CO<sub>2</sub> Levels</figcaption>
 </figure>
 <h2 id="goal-13-and-future-targets">Goal 13 and Future Targets</h2>
-<p>The Goal 13 of SDGs envisions a 43% reduction in GHG emissions by 2030 starting from 2010, culminating in net-zero emissions by 2050. The above graphs as well as sources reveal CO<sub>2</sub> levels of approximately 390 ppm in 2010 and 419 ppm in 2023 (Source: <a href="https://climate.nasa.gov/vital-signs/carbon-dioxide/#:~:text=Although%20total%20CO2%20is,photosynthesis%20on%20a%20massive%20scale.">Carbon Dioxide | Vital Signs – Climate Change</a>),i.e., a 7.5% increase as opposed to the 43% targeted decrease. Indicator 2, reflecting on total GHG emissions, seems to fall short of anticipated targets. Addressing this shortfall requires not only governmental policies but also individual contributions. Transitioning to green fuel vehicles, re-assessing agricultural practices like Stubble burning, increasing vegetation cover, and embracing recycling and reuse initiatives stand as actionable steps towards a sustainable future.</p>
+<p>The Goal 13 of SDGs envisions a 43% reduction in GHG emissions by 2030 starting from 2010, culminating in net-zero emissions by 2050. The above graphs as well as sources reveal CO<sub>2</sub> levels of approximately 390 ppm in 2010 and 419 ppm in 2023 (Source: <a href="https://climate.nasa.gov/vital-signs/carbon-dioxide/#:~:text=Although%20total%20CO2%20is,photosynthesis%20on%20a%20massive%20scale.">Carbon Dioxide | Vital Signs – Climate Change</a>), i.e., a 7.5% increase as opposed to the 43% targeted decrease. Indicator 2, reflecting on total GHG emissions, seems to fall short of anticipated targets. Addressing this shortfall requires not only governmental policies but also individual contributions. Transitioning to green fuel vehicles, re-assessing agricultural practices like Stubble burning, increasing vegetation cover, and embracing recycling and reuse initiatives stand as actionable steps towards a sustainable future.</p>
 <h2 id="some-fun-insight-seasonal-fluctuations">Some Fun Insight: Seasonal Fluctuations</h2>
 <p>Diving into the intricacies of annual CO<sub>2</sub> fluctuations, we uncover the profound impact of seasonal cycles in photosynthesis. From the Northern Hemisphere spring, where plant growth absorbs CO<sub>2</sub>, to the autumn, marked by plant decomposition releasing CO<sub>2</sub>, a symphony of natural processes influences atmospheric CO<sub>2</sub> levels. A parallel, albeit milder, pattern plays out in the Southern Hemisphere during opposing seasons.</p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/Jtxx52XOx7I?si=wOEqck4N_nilDQdO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
