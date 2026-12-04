@@ -7,7 +7,7 @@ author:
   - name: Jyoti Bhogal
     url: https://jyoti-bhogal.github.io/about-me/
 url: https://jyoti-bhogal.github.io/about-me/
-preview: Djangonaut_space_blog_banner_blog_2.png
+preview: Djangonaut_space_blog_banner_blog_3.png
 date:  11-27-2026
 base_url: https://jyoti-bhogal.github.io/about-me/
 twitter:
