@@ -1,0 +1,189 @@
+---
+title: "Into orbit! Seeing django CMS documentation in a different light 🌗"
+subtitle: Djangonaut Space Session 7 | Blog 2 | Dark and light mode compatibility, image processing with Python and content versioning in django CMS.
+description: 
+ This blog post is the second in a series of blogs about my journey as a Djangonaut. It covers my experience with dark and light mode compatibility, image processing with Python, and content versioning in django CMS.
+author:
+  - name: Jyoti Bhogal
+    url: https://jyoti-bhogal.github.io/about-me/
+url: https://jyoti-bhogal.github.io/about-me/
+preview: Djangonaut_space_blog_banner_blog_2.png
+date:  11-21-2026
+base_url: https://jyoti-bhogal.github.io/about-me/
+twitter:
+  creator: "@Jyoti_Bhogal1"
+categories: [Django, Python, Djangonaut Space, Open Source Software, Open Data, Open Science, Free Software, Software, Research Software, Mentee, Mentorship, djangoCMS] 
+output:
+  distill::distill_article:
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE,
+                      out.width = "100%",
+                      out.extra="style='border:1px solid black;'")
+
+```
+
+```{r klippy, echo=FALSE, include=TRUE}
+klippy::klippy(
+  position = c("top", "right"),
+  tooltip_message = "Copy code",
+  tooltip_success = "Copied!"
+)
+```
+
+![](Djangonaut_space_blog_banner_blog_2.png) 
+
+Having made my [first contribution to django CMS](https://github.com/django-cms/djangocms-transfer/pull/62), I was ready for my next mission as a Djangonaut\!
+
+This time, my contribution involved a different aspect of software documentation: making visual content compatible with both light and dark modes.
+
+What initially appeared to be a small image formatting issue turned out to be an opportunity to explore image processing with Python, understand content versioning in django CMS and reflect on the maintainability of documentation across a software ecosystem.
+
+## **My second mission: Light and dark mode compatibility**
+
+The second issue that I worked on was in the [django CMS user guide repository](https://github.com/django-cms/user-guide): [Issue \#7 \- Change the picture in "Version States"](https://github.com/django-cms/user-guide/issues/7).
+
+The django CMS user guide contains a diagram illustrating the different states that a version of content can be in.
+
+The diagram had a transparent background, and its darker elements were clearly visible when the documentation was viewed in light mode.
+
+**However**, when switching to dark mode, the darker elements of the diagram became difficult to distinguish from the background. The same image, therefore, offered a different reading experience depending on the user's preferred display mode.
+
+**Before the fix:**
+
+![Original version states diagram with a transparent background.](before_fix.png)
+
+**Therefore**, I used Python to process the original image, replacing its transparent background with a white background whilst retaining its original dimensions and content. This made the diagram readable in both light and dark modes.
+
+**After the fix:**
+
+![Revised version states diagram with an opaque white background, improving visibility in dark mode.](after_fix.png)
+
+## **Understanding the four version states in django CMS**
+
+Before working on the image, I was curious to understand the concept that the diagram was illustrating.
+
+Content versioning allows website editors to manage changes to their content without necessarily affecting what is currently visible to website visitors.
+
+The [django CMS documentation](https://docs.django-cms.org/en/stable/explanation/publishing.html#with-djangocms-versioning) describes four version states:
+
+| Version state | Description |
+| ----- | ----- |
+| **Draft** | A version that is being prepared or edited and has not yet been published. |
+| **Published** | A version that is currently available to website visitors. |
+| **Unpublished** | A previously published version that is no longer publicly visible. |
+| **Archived** | A version retained as part of the content's history but no longer active. |
+
+Understanding these states was particularly useful for another issue that I subsequently worked on, involving the archive grouping logic in `djangocms-stories`.
+
+It was interesting to see how a concept introduced through a documentation contribution became relevant to a more technical contribution later in my journey.
+
+## **Processing the image using Python**
+
+For this issue, I used [Pillow](https://pillow.readthedocs.io/), a Python library for image processing.
+
+Pillow can be installed using:
+
+```bash
+python -m pip install Pillow
+```
+
+The following is the Python code that I used to process the image:
+
+```python
+from PIL import Image
+
+image = Image.open("08-version-states.png").convert("RGBA")
+
+background = Image.new("RGBA", image.size, "white")
+background.alpha_composite(image)
+
+background.convert("RGB").save("08-version-states-fixed.png")
+```
+
+There are four main steps involved in this process:
+
+* **Read the original image:** Open the image and convert it to RGBA format.  
+* **Create a background:** Generate a white image with dimensions identical to those of the original image.  
+* **Composite the images:** Place the original image over the white background using `alpha_composite()`.  
+* **Save the output:** Convert the resulting image to RGB and save it as a new PNG file.
+
+### **RGB versus RGBA**
+
+One particularly useful concept here is the difference between RGB and RGBA.
+
+RGB represents the three colour channels: Red, Green and Blue. RGBA includes an additional channel, Alpha, which represents the opacity of a pixel.
+
+By compositing the original image onto an opaque white background, I was able to remove its transparency whilst preserving the visual content of the diagram.
+
+The entire image processing task required just a few lines of Python code\!
+
+### **Updating and testing the documentation**
+
+Once the revised image was generated, I updated the corresponding image reference in the `reStructuredText` (`.rst`) documentation file to point to the new image.
+
+I then built the documentation locally using:
+
+```bash
+make html
+```
+
+This allowed me to verify the appearance of the revised diagram in both light and dark modes before submitting my contribution.
+
+## **From a single image to a wider documentation challenge**
+
+Whilst working on another issue related to the archive grouping logic in `djangocms-stories`, I spent time reading various django CMS tutorials and documentation pages.
+
+I noticed something interesting: the version states diagram appeared in multiple places across the django CMS documentation ecosystem.
+
+This makes sense because content versioning is a fundamental concept relevant to several django CMS packages.
+
+However, it also raises an interesting software maintenance question:
+
+*If the same image is used across multiple documentation pages and repositories, how can we ensure that improvements to the image are consistently reflected across all of them?*
+
+Following this observation, I opened [Issue \#125 in the djangocms-stories repository](https://github.com/django-cms/djangocms-stories/issues/125) to highlight the related issue.
+
+Some potential approaches could include maintaining a shared collection of documentation images, reusing centrally maintained assets or developing a reusable image processing workflow.
+
+Whilst these approaches were beyond the scope of my current contribution, I would find it interesting to explore them further.
+
+## **Second mission accomplished\!**
+
+My second [pull request (PR \#18)](https://github.com/django-cms/user-guide/pull/18) was merged\!
+
+This contribution helped me appreciate that software accessibility is not limited to the functionality of the software itself. It also extends to the documentation, illustrations and learning materials that help people use the software.
+
+With dynamic badges and image processing behind me, my next mission involved exploring the behaviour of published dates, archive grouping and regression testing in django CMS.
+
+More about that in the next blog\!
+
+## **Acknowledgements**
+
+I would like to extend my sincere gratitude to Fabian Braun, my Navigator, for his technical mentorship; Varun Kasyap, my Captain, for his support throughout the programme; and the Djangonaut Space session organisers for creating this opportunity to learn, contribute and engage with the Django community.
+
+## **References**
+
+1. [Djangonaut Space](https://djangonaut.space/)  
+2. [django CMS user guide \- GitHub repository](https://github.com/django-cms/user-guide)  
+3. [Issue \#7: Change the picture in "Version States"](https://github.com/django-cms/user-guide/issues/7)  
+4. [PR \#18: Improve version states diagram visibility in dark mode](https://github.com/django-cms/user-guide/pull/18)  
+5. [django CMS documentation \- Publishing and versioning](https://docs.django-cms.org/en/stable/explanation/publishing.html)  
+6. [Pillow \- Python Imaging Library documentation](https://pillow.readthedocs.io/)  
+7. [Pillow \- Image module and alpha compositing](https://pillow.readthedocs.io/en/stable/reference/Image.html)  
+8. [djangocms-stories \- Issue \#125](https://github.com/django-cms/djangocms-stories/issues/125)
+
+***Happy exploring\!***
+
+## Get In Touch:
+
+**Email:** [bhogaljyoti1@gmail.com](mailto:bhogaljyoti1@gmail.com)   
+**LinkedIn:** [jyoti-bhogal](http://www.linkedin.com/in/jyoti-bhogal)  
+**GitHub:** [jyoti-bhogal](https://github.com/jyoti-bhogal)   
+**Mastodon:** [jyoti_bhogal](https://mastodon.social/@jyoti_bhogal)
+
+**Bluesky:** [jyoti-bhogal.bsky.social](https://bsky.app/profile/jyoti-bhogal.bsky.social)
+
+**Website:** https://jyoti-bhogal.github.io/about-me/index.html
+
