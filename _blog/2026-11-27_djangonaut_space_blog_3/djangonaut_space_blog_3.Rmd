@@ -1,5 +1,5 @@
 ---
-title: "A journey through time! Exploring dates and regression testing in django CMS 🚀"
+title: "Back to the Future! Exploring dates and regression testing in django CMS 🚀"
 subtitle: Djangonaut Space Session 7 | Blog 3 | Archive grouping logic, editable installations, and regression testing in django CMS.
 description: 
  This blog post is the third in a series of blogs documenting my journey as a Djangonaut. It focuses on my contributions to the django CMS user guide, specifically addressing issues related to archive grouping logic, editable installations, and regression testing. The post highlights the challenges I faced, the solutions I implemented, and the insights I gained about software documentation and maintenance. 
