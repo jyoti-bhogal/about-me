@@ -1,6 +1,6 @@
 ---
 title: "Liftoff! My first contribution to django CMS 🚀"
-subtitle: Djangonaut Space Session 7 | Dynamic README badges and navigating the django CMS ecosystem.
+subtitle: Djangonaut Space Session 7 | Blog 1 | Dynamic README badges and navigating the django CMS ecosystem.
 description: 
  This blog post is part of the Djangonaut Space series, where I share my journey of exploring the django CMS ecosystem. In this post, I discuss my first contribution to the django CMS project, which involved adding dynamic README badges to the repository. I also provide insights into navigating the django CMS ecosystem and how to get started with contributing to open source projects.
 author:
@@ -40,7 +40,7 @@ Not quite the rocket launch I had imagined\!
 
 Nevertheless, I was excited about spending the next few weeks exploring django CMS, understanding its software architecture and contributing to its development as part of Djangonaut Space Session 7\.
 
-## **1\. Exploring the django CMS universe**
+## **Exploring the django CMS universe**
 
 One of my fundamental questions at the beginning of the programme was: if Django can already be used to develop websites and blogs, what does django CMS bring to the table?
 
@@ -59,7 +59,7 @@ His suggestion was to start with a relatively small issue, experience the entire
 
 And that is precisely what I decided to do.
 
-## **2\. My first mission: Dynamic badges**
+## **Mission 1.0: Dynamic badges**
 
 My first contribution was a documentation and housekeeping issue in the [`djangocms-transfer`](https://github.com/django-cms/djangocms-transfer) repository: [Issue \#56 \- Add dynamic badges](https://github.com/django-cms/djangocms-transfer/issues/56).
 
@@ -71,7 +71,7 @@ The `djangocms-transfer` repository already had badges in its README, and these 
 
 **Therefore**, I worked on replacing static information with dynamic badges that could retrieve up-to-date information automatically.
 
-## **3\. Static versus dynamic badges**
+## **Static versus dynamic badges**
 
 During our technical mentorship meeting, Fabian suggested that I look at the README of the [core django CMS repository](https://github.com/django-cms/django-cms), which already used dynamic badges.
 
@@ -106,7 +106,7 @@ Illustrative example: Only the dynamic badge retrieves the latest version automa
 
 The second approach reduces the need for manual intervention with every new release.
 
-## **4\. Discovering Shields.io**
+## **Discovering Shields.io**
 
 One particularly useful resource I came across while working on this issue was [Shields.io](https://shields.io/).
 
@@ -136,7 +136,7 @@ The `image` directive specifies the badge image, `target` makes the badge clicka
 
 A useful resource not just for my contribution to django CMS, but also for the other open source software projects I work on\!
 
-## **5\. First mission accomplished\!**
+## **First mission accomplished\!**
 
 With the launch of the Djangonaut Space, my first PR had been merged\!
 
