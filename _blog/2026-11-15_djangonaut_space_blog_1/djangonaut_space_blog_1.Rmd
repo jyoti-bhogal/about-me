@@ -1,0 +1,179 @@
+---
+title: "Liftoff! My first contribution to django CMS 🚀"
+subtitle: Djangonaut Space Session 7 | Dynamic README badges and navigating the django CMS ecosystem.
+description: 
+ This blog post is part of the Djangonaut Space series, where I share my journey of exploring the django CMS ecosystem. In this post, I discuss my first contribution to the django CMS project, which involved adding dynamic README badges to the repository. I also provide insights into navigating the django CMS ecosystem and how to get started with contributing to open source projects.
+author:
+  - name: Jyoti Bhogal
+    url: https://jyoti-bhogal.github.io/about-me/
+url: https://jyoti-bhogal.github.io/about-me/
+preview: Djangonaut_space_blog_banner_blog_1.png
+date:  11-15-2026
+base_url: https://jyoti-bhogal.github.io/about-me/
+twitter:
+  creator: "@Jyoti_Bhogal1"
+categories: [Django, Python, Djangonaut Space, Open Source Software, Open Data, Open Science, Free Software, Software, Research Software, Mentee, Mentorship, djangoCMS] 
+output:
+  distill::distill_article:
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE,
+                      out.width = "100%",
+                      out.extra="style='border:1px solid black;'")
+
+```
+
+```{r klippy, echo=FALSE, include=TRUE}
+klippy::klippy(
+  position = c("top", "right"),
+  tooltip_message = "Copy code",
+  tooltip_success = "Copied!"
+)
+```
+
+![](Djangonaut_space_blog_banner_blog_1.png) 
+
+My journey as a Djangonaut began with a rather unexpected challenge. Just as I was getting ready to explore django CMS, my laptop keyboard was physically damaged, and I had to submit my laptop to the service centre for eight (\!) working days. I managed much of the first week using my mobile phone.
+
+Not quite the rocket launch I had imagined\!
+
+Nevertheless, I was excited about spending the next few weeks exploring django CMS, understanding its software architecture and contributing to its development as part of Djangonaut Space Session 7\.
+
+## **1\. Exploring the django CMS universe**
+
+One of my fundamental questions at the beginning of the programme was: if Django can already be used to develop websites and blogs, what does django CMS bring to the table?
+
+Django is a web framework, whereas django CMS is a content management system built on top of Django, providing additional functionality for creating, editing and managing website content.
+
+Something that particularly interested me was the modular architecture of django CMS. Its ecosystem spans several repositories, each serving a particular purpose. For example:
+
+* **`djangocms-stories`** for managing stories and blog posts.  
+* **`djangocms-versioning`** for managing different versions of content.  
+* **`django-filer`** for managing files and images.  
+* **`djangocms-transfer`** for transferring content between django CMS installations.
+
+Fabian Braun, my Navigator, introduced me to the [django CMS ecosystem](https://www.django-cms.org/) and shared a curated list of beginner-friendly issues across its repositories.
+
+His suggestion was to start with a relatively small issue, experience the entire contribution workflow, and then gradually move towards more substantial issues.
+
+And that is precisely what I decided to do.
+
+## **2\. My first mission: Dynamic badges**
+
+My first contribution was a documentation and housekeeping issue in the [`djangocms-transfer`](https://github.com/django-cms/djangocms-transfer) repository: [Issue \#56 \- Add dynamic badges](https://github.com/django-cms/djangocms-transfer/issues/56).
+
+You might have noticed those small, colourful labels at the top of README files in GitHub repositories. They are called **badges**, and they provide a quick overview of information such as the latest package version, build status and test coverage.
+
+The `djangocms-transfer` repository already had badges in its README, and these provided useful information about the package.
+
+**However,** the package version displayed in a badge was hard-coded. This meant that whenever a new version of the package was released, the corresponding badge would need to be updated manually to reflect the latest version. This goes for both, the releases of djangocms-transfer as well as its dependencies on other packages, for example, which all versions of Python are support by djangocms-transfer. 
+
+**Therefore**, I worked on replacing static information with dynamic badges that could retrieve up-to-date information automatically.
+
+## **3\. Static versus dynamic badges**
+
+During our technical mentorship meeting, Fabian suggested that I look at the README of the [core django CMS repository](https://github.com/django-cms/django-cms), which already used dynamic badges.
+
+I carefully compared the badge URLs in the `README.rst` files of the two repositories.
+
+The fundamental difference was in how the information displayed by the badges was obtained.
+
+A static badge contains information that is explicitly specified in its URL, whereas a dynamic badge retrieves information from an external source, such as the [Python Package Index (PyPI)](https://pypi.org/).
+
+For instance, consider the following illustrative URLs:
+
+**Static badge:**
+
+```{}
+.. |django| image:: https://img.shields.io/badge/django-4.2,%205.0,%205.1-blue.svg
+```
+
+**Dynamic badge:**
+
+```{}
+.. |django| image:: https://img.shields.io/pypi/frameworkversions/django/django-cms.svg
+```
+
+**Static badge**
+
+Manually specified version
+
+**Dynamic badge**
+
+Version retrieved from PyPI  
+Illustrative example: Only the dynamic badge retrieves the latest version automatically.
+
+The second approach reduces the need for manual intervention with every new release.
+
+## **4\. Discovering Shields.io**
+
+One particularly useful resource I came across while working on this issue was [Shields.io](https://shields.io/).
+
+What I really liked about this website was how convenient it made the entire process of creating badges.
+
+Depending on the type of badge, you can provide the relevant package or repository information and obtain the badge in five different formats:
+
+* URL  
+* Markdown  
+* reStructuredText (reST)  
+* AsciiDoc  
+* HTML
+
+Since the django CMS repositories use `reStructuredText` for their `README` files, I was particularly interested in the `reST` output.
+
+For example, a dynamic PyPI version badge can be incorporated into a `README.rst` file as follows:
+
+```{}
+|PyPI|
+
+.. |PyPI| image:: https://img.shields.io/pypi/v/djangocms-transfer
+   :target: https://pypi.org/project/djangocms-transfer/
+   :alt: PyPI version
+```
+
+The `image` directive specifies the badge image, `target` makes the badge clickable, and `alt` provides alternative text.
+
+A useful resource not just for my contribution to django CMS, but also for the other open source software projects I work on\!
+
+## **5\. First mission accomplished\!**
+
+With the launch of the Djangonaut Space, my first PR had been merged\!
+
+Although this was a relatively small documentation contribution, it helped me become familiar with the contribution workflow within the django CMS ecosystem.
+
+It also made me appreciate how small improvements in software documentation can contribute towards reducing the maintenance effort associated with a project.
+
+With my first contribution behind me, I was ready to explore another aspect of software documentation: visual accessibility. This time, the challenge involved an image that worked well in light mode but not in dark mode, a few lines of Python code, and an introduction to the concept of content versioning in django CMS.
+
+More about that in the next blog\!
+
+## **Acknowledgements**
+
+I would like to extend my sincere gratitude to Fabian Braun, my Navigator, for his technical mentorship; Varun Kasyap, my Captain, for his support throughout the programme; and the Djangonaut Space session organisers for creating this wonderful opportunity to learn, contribute and engage with the Django community.
+
+## **References**
+
+1. [Djangonaut Space](https://djangonaut.space/)  
+2. [django CMS ecosystem overview](https://www.django-cms.org/about-django-cms/ecosystem/)  
+3. [django CMS ecosystem \- GitHub repository](https://github.com/django-cms/djangocms-ecosystem)  
+4. [django CMS \- GitHub repository](https://github.com/django-cms/django-cms)  
+5. [Issue \#56: Add dynamic badges](https://github.com/django-cms/djangocms-transfer/issues/56)  
+6. [PR 62: Fixes 56: README has build status dynamic badge \#56](https://github.com/django-cms/djangocms-transfer/pull/62)  
+7. [Shields.io](https://shields.io/)  
+8. [djangocms-transfer release notes](https://github.com/django-cms/djangocms-transfer/releases)
+
+_**Happy exploring**!_ 
+
+
+## Get In Touch:
+
+**Email:** [bhogaljyoti1@gmail.com](mailto:bhogaljyoti1@gmail.com)   
+**LinkedIn:** [jyoti-bhogal](http://www.linkedin.com/in/jyoti-bhogal)  
+**GitHub:** [jyoti-bhogal](https://github.com/jyoti-bhogal)   
+**Mastodon:** [jyoti_bhogal](https://mastodon.social/@jyoti_bhogal)
+
+**Bluesky:** [jyoti-bhogal.bsky.social](https://bsky.app/profile/jyoti-bhogal.bsky.social)
+
+**Website:** https://jyoti-bhogal.github.io/about-me/index.html
+
