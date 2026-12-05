@@ -3,7 +3,13 @@ title: "Jyoti Bhogal"
 description: |
   Hi, I'm Jyoti
 output_dir: "docs"
+base_url: "https://jyoti-bhogal.github.io/about-me/"
 theme: jyoti-bhogal-theme.css
+rss:
+  full_content: true
+  categories:
+    - Outreachy
+
 navbar:
   right:
     - text: "Home"

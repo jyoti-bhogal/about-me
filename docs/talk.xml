@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:distill="https://distill.pub/journal/" version="2.0">
+  <channel>
+    <title>Jyoti Bhogal</title>
+    <link>https://jyoti-bhogal.github.io/about-me/</link>
+    <atom:link href="https://jyoti-bhogal.github.io/about-me/talk.xml" rel="self" type="application/rss+xml"/>
+    <description>Hi, I'm Jyoti
+</description>
+    <generator>Distill</generator>
+    <lastBuildDate>Thu, 09 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Community as Infrastructure: Uncovering the Hidden Impact of Research Software in Research Excellence</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-10-08_hidden_ref_festival_2025</link>
+      <description>A lightning talk about the hidden impact of research software in the research excellence ecosystem.</description>
+      <category>Research Software</category>
+      <category>HiddenREF</category>
+      <category>Research Excellence</category>
+      <category>Data</category>
+      <category>Open Data</category>
+      <category>Lightning Talk</category>
+      <category>Talk</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>HiddenREF Festival 2025</category>
+      <category>5% Manifesto</category>
+      <category>ThinkTank Science Museum</category>
+      <category>Birmingham</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-10-08_hidden_ref_festival_2025</guid>
+      <pubDate>Thu, 09 Oct 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-10-08_hidden_ref_festival_2025/hiddenref_festival_2025_group_photo_day_1.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Drawing Parallels: A Unicorn Mandala Art Workshop on Open Data &amp; Collaborations</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-09-28_open_data_camp_10</link>
+      <description>A unicorn mandala art workshop on the 'Drawing Parallels: A Unicorn Mandala Art Workshop on Open Data &amp; Collaborations' at the Open Data Camp 10, University of Edinburgh, Business School, Edinburgh, in-person in September 2025.</description>
+      <category>Research Software</category>
+      <category>Data</category>
+      <category>Open Data</category>
+      <category>Workshop</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>Open Data Camp 10</category>
+      <category>University of Edinbuurgh</category>
+      <category>Edinburgh</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-09-28_open_data_camp_10</guid>
+      <pubDate>Sun, 28 Sep 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-09-28_open_data_camp_10/collage_3.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Five Common Research Data Management Issues &amp; How to Resolve them: With Python Packaging using 'Hatch' from PyPI</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-09-17_pycon_uk_2025</link>
+      <description>A lightning talk on the research data management with python packaging from PyPI at the PyCon UK 2025, Contact Theater, Manchester, in-person in September 2025.</description>
+      <category>Research Software</category>
+      <category>Talk</category>
+      <category>Lightning Talk</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>PyCon UK 2025</category>
+      <category>Manchester</category>
+      <category>Python</category>
+      <category>Django</category>
+      <category>Django Girls+</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-09-17_pycon_uk_2025</guid>
+      <pubDate>Wed, 17 Sep 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-09-17_pycon_uk_2025/PyConUK2025_lightning_talk_image_1.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Research Software Engineering Asia Association (RSE Asia) Updates</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-09-10_rsecon25_rse_worldwide</link>
+      <description>A talk on the 'Research Software Engineering Asia Association (RSE Asia) Updates' at the RSE Worldwide Session at the RSECon25, University of Warwick, Coventry, in-person in September 2025.</description>
+      <category>Research Software</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>RSECon25</category>
+      <category>RSE Asia updates</category>
+      <category>RSE Worldwide session</category>
+      <category>Coventry</category>
+      <category>Asia</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-09-10_rsecon25_rse_worldwide</guid>
+      <pubDate>Thu, 11 Sep 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-09-10_rsecon25_rse_worldwide/RSECon25_RSE_Asia_updates_talk_image.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Enabling Research Software Excellence through RSE Community Conversations: An African and Asian Collaboration</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-09-09_rsecon25_lightning</link>
+      <description>An lightning talk on 'Enabling Research Software Excellence through RSE Community Conversations: An African and Asian Collaboration' at the RSECon25, University of Warwick, Coventry, in-person in September 2025.</description>
+      <category>Research Software</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>RSECon25</category>
+      <category>Lightning Talk</category>
+      <category>Coventry</category>
+      <category>Poster</category>
+      <category>Asia</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-09-09_rsecon25_lightning</guid>
+      <pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-09-09_rsecon25_lightning/jyoti_rsecon25_lightning_talk_image.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Understanding the Personas of Research Software Engineers from Asian Institutes</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-08-03_apan60</link>
+      <description>An invited talk on 'Understanding the Personas of Research Software Engineers from Asian Institutes' at the APAN60 meeting, Convention Center, Hong Kong, in-person in Jul-Aug 2025.</description>
+      <category>Research Software</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>APAN60</category>
+      <category>Hong Kong</category>
+      <category>APAN</category>
+      <category>User Persona</category>
+      <category>Asia</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-08-03_apan60</guid>
+      <pubDate>Sun, 03 Aug 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-08-03_apan60/jyoti_apan60_talk.jpg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Halò Scotland! Speaking at EPCC in the Edinburgh Sunshine</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-06-06_epcc</link>
+      <description>An invited talk on 'Research Study on the Research Software Engineering (RSEng) Landscape in Asia' at the EPCC, University of Edinburgh, in-person in May 2025.</description>
+      <category>Research Software</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Institute for Research Software (IRS) (previously the Software Sustainability Institute (SSI))</category>
+      <category>EPCC</category>
+      <category>Edinburgh</category>
+      <category>Scotland</category>
+      <category>United Kingdom</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-06-06_epcc</guid>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-06-06_epcc/epcc_jyoti_talk_title_slide.jpeg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>Advancing DEI in Research Software through the Research Software Engineering (RSEng) Asia Association</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-04-10_sca2025</link>
+      <description>A Presentation Talk on 'Advancing DEI in Research Software through the Research Software Engineering (RSEng) Asia Association' at the SuperComputing Asia 2025 meeting online in March 2025.</description>
+      <category>Research Software</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>DEI</category>
+      <category>HPC</category>
+      <category>WHPC</category>
+      <category>Singapore</category>
+      <category>Online</category>
+      <category>Remote</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-04-10_sca2025</guid>
+      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-04-10_sca2025/SCA2025_WHPC_Panel_Speaker_Images.png" medium="image" type="image/png" width="2214" height="1340"/>
+    </item>
+    <item>
+      <title>Building Bridges: Advancing Research Software Engineering and Open Science in Asia</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-03-31_apan59</link>
+      <description>A Presentation Talk on 'Building Bridges: Advancing Research Software Engineering and Open Science in Asia' at the Asia-Pacific Advanced Network's APAN59 meeting online in March 2025.</description>
+      <category>Research Software</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>APAN</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Yokohama</category>
+      <category>Japan</category>
+      <category>Online</category>
+      <category>Remote</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-03-31_apan59</guid>
+      <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-03-31_apan59/APAN59_slide_main_page.png" medium="image" type="image/png" width="960" height="540"/>
+    </item>
+    <item>
+      <title>Accelerating India's Open Science Journey with Python</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2024-10-26_pycon_india_2024</link>
+      <description>A Lightning Talk on 'Accelerating India's Open Science Journey with Python' at the PyCon India 2024 Conference.</description>
+      <category>Python</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Lightning Talk</category>
+      <category>Accessibility</category>
+      <category>Open Source</category>
+      <category>Bengaluru</category>
+      <category>India</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2024-10-26_pycon_india_2024</guid>
+      <pubDate>Sat, 26 Oct 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2024-10-26_pycon_india_2024/lit_talk_title.jpeg" medium="image" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>RSE Worldwide Session 2024: RSE Asia Association</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2024-09-02_rsecon24_rse_worldwide_session</link>
+      <description>A Lightning Talk on 'RSE Worldwide Session 2024: RSE Asia Association' at the RSECon24 online in September 2024.</description>
+      <category>Research Software</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>Lightning Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>RSE Asia</category>
+      <category>New Castle</category>
+      <category>United Kingdom</category>
+      <category>Remote</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2024-09-02_rsecon24_rse_worldwide_session</guid>
+      <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2024-09-02_rsecon24_rse_worldwide_session/talk_preview.png" medium="image" type="image/png" width="2861" height="1574"/>
+    </item>
+    <item>
+      <title>RSE Asia Australia 2024 (RSEAA24) Unconference: Strategy and Policy Panel</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2024-10-05_rseaa24_strategy_policy_panel</link>
+      <description>A panel discussion on 'Strategy and Policy' at the RSEAA24 unconference online in September 2024.</description>
+      <category>Research Software</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>Panel</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>RSE Asia</category>
+      <category>Remote</category>
+      <category>Online</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2024-10-05_rseaa24_strategy_policy_panel</guid>
+      <pubDate>Mon, 30 Sep 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2024-10-05_rseaa24_strategy_policy_panel/RSEAA24_panel.png" medium="image" type="image/png" width="1920" height="1080"/>
+    </item>
+    <item>
+      <title>What is Research Software and Why Should we Think About its Sustainability?</title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2025-03-30_apan58</link>
+      <description>A Presentation Talk on 'What is Research Software and Why Should we Think About its Sustainability?' at the Asia-Pacific Advanced Network's APAN58 meeting in August 2024.</description>
+      <category>Research Software</category>
+      <category>Conference</category>
+      <category>Talk</category>
+      <category>APAN</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Online</category>
+      <category>Remote</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2025-03-30_apan58</guid>
+      <pubDate>Tue, 27 Aug 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2025-03-30_apan58/APAN58_talk_image_1_software_sustainability_methods.png" medium="image" type="image/png" width="1600" height="730"/>
+    </item>
+    <item>
+      <title>PythonPune: Geospatial Data Visualisation: Tracking Sustainable Development Goals with Open Data and Open Source Software </title>
+      <dc:creator>Jyoti Bhogal</dc:creator>
+      <link>https://jyoti-bhogal.github.io/about-me/talks/2024-03-10_pythonpune</link>
+      <description>A Demo Talk on 'Geospatial Data Visualization: Tracking Sustainable Development Goals with Open Data and Open Source Software' at the PythonPune monthly meetup in-person in February 2024.</description>
+      <category>Python</category>
+      <category>Meetup</category>
+      <category>Talk</category>
+      <category>Open Science</category>
+      <category>Open Source</category>
+      <category>Pune</category>
+      <category>India</category>
+      <category>In Person</category>
+      <guid>https://jyoti-bhogal.github.io/about-me/talks/2024-03-10_pythonpune</guid>
+      <pubDate>Fri, 15 Mar 2024 00:00:00 +0000</pubDate>
+      <media:content url="https://jyoti-bhogal.github.io/about-me/talks/2024-03-10_pythonpune/Jyoti_Bhogal_PythonPune_February_2024_PuneMeetup.png" medium="image" type="image/png" width="960" height="540"/>
+    </item>
+  </channel>
+</rss>
