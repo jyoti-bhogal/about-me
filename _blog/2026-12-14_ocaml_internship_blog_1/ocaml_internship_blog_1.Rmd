@@ -1,0 +1,203 @@
+---
+title: "Of Camels, Code, and Community: My Outreachy Journey Begins!"
+subtitle: 
+description: 
+ In this blog post, I share my experiences and learnings during the contribution period of my Outreachy internship with the OCaml community. I discuss my motivations for applying, the challenges I faced, and the skills I developed while contributing to the OCaml-TIFF library. I also provide insights into my proudest contributions and the resources that helped me learn OCaml and functional programming.
+author:
+  - name: Jyoti Bhogal
+    url: https://jyoti-bhogal.github.io/about-me/
+url: https://jyoti-bhogal.github.io/about-me/
+preview: ocaml_logo_crochet.jpg
+date:  12-14-2026
+base_url: https://jyoti-bhogal.github.io/about-me/
+twitter:
+  creator: "@Jyoti_Bhogal1"
+categories: [TIFF, byte, bits, pixel, image, data, opam, dune, Open Source Software, Open Data, Open Science, Free Software, Software, Functional Programming, Geospatial, Research Software, Meta data, Outreachy, Internship, OCaml, GeoTIFF] 
+output:
+  distill::distill_article:
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE,
+                      out.width = "100%",
+                      out.extra="style='border:1px solid black;'")
+
+```
+
+```{r klippy, echo=FALSE, include=TRUE}
+klippy::klippy(
+  position = c("top", "right"),
+  tooltip_message = "Copy code",
+  tooltip_success = "Copied!"
+)
+```
+
+![](ocaml_logo_crochet.jpg)
+
+*The OCaml camel from [the official logo](https://ocaml.org/logo), one crochet stitch at a time\!*
+
+Taking inspiration from the logo on the [OCaml website](https://ocaml.org/), I studied its colours and dimension ratio and created a prototype in a spreadsheet, where each spreadsheet cell represents a pixel or one single crochet stitch. The pixelation wasn't fine enough to capture the curvature of the camel, so, with the help of an AI assistant, I created a finer pixelated pattern and crocheted it myself using orange and white yarn!
+
+## A little about me!
+
+Hello reader! I am Jyoti Bhogal (she/her), an open-source software and open science enthusiast who loves working at the intersection of research and software technology. I am a Research Software Engineering advocate with a background in Statistics, and R and Python have been my primary programming languages.
+
+I am delighted to be an [Outreachy](https://www.outreachy.org/) intern with the [OCaml community](https://ocaml.org/community) for the December 2026 cohort!
+
+OCaml is a statically typed, functional programming language that places particular emphasis on expressiveness and safety. I will be contributing to [OCaml-TIFF](https://github.com/geocaml/ocaml-tiff), a library written in OCaml for reading, writing, and processing TIFF image data. This includes GeoTIFF files, which store geographical information alongside image data.
+
+My internship project is titled **Improving TIFF Support for OCaml's Geospatial Libraries**.
+
+Apart from working with software, I loveeeee crocheting 🧶, cycling 🚲, and reading books 📚 (mostly fiction these days). I also love taking notes. I take notes about sooooo many things, some of which are prooooobably not even important enough to take notes about!
+
+## What motivated me to apply to Outreachy?
+
+R has been my primary programming language since my Bachelor's degree in Statistics, and over the years, I gradually started working with Python too.
+
+In 2019, I attended my first open-source software community meetup with R-Ladies Pune. Until then, much of my interaction with open-source software had been through the software itself in my coursework. Here, I got to know the people behind it and appreciate the community that makes it possible.
+
+> I came for the language; stayed for the people!
+
+At PyCon India 2023, I met an Outreachy alumna who spoke with such excitement about her internship, everything she had learnt, and the outputs of her project. Outreachy Internship seemed like a wonderful opportunity to channel my enthusiasm for open-source communities into meaningful software contributions.
+
+When I came across the advertisement for the upcoming Outreachy cohort in August 2026, I pressed the apply button!
+
+The application process involved three stages: the initial application, the contribution period and the final application.
+
+## The Contribution Period
+
+> It would be an understatement to say that Contribution Phase was any less than a rollercoaster ride!
+
+Four weeks filled with excitement, curiosity, uncertainty, stress, nervousness, and some very happy moments!
+
+It was the communication with my mentor, Patrick Ferris, through GitHub issues and PRs that kept me going, alongside my persistence and interests in open-source programming languages, image analysis, the geospatial domain and my newfound interest in functional programming, especially its interaction with systems programming!
+
+Appreciative responses from my mentor left me thrilled, while constructive feedback helped me shape my code contributions to be of high quality and in line with the long-term vision of the project.
+
+The first PR merge and the follow-up mentor comment helped set the momentum for me:
+
+![](Blog_1_image_GH_PR_mentor_comment_1.png) 
+
+By the way, this PR was not for any issue already listed in the repository!
+
+While setting up the library locally to work on my first assigned issue, I encountered a failure when running `dune build`. The problem involved missing integer wrappers around an occurrence of `Tiff.Uint8` constructor in `test/test_tiff.ml`.
+
+I investigated the problem, reported it as [Issue #93](https://github.com/geocaml/ocaml-tiff/issues/93), and submitted a fix through [PR #94](https://github.com/geocaml/ocaml-tiff/pull/94), applying the appropriate wrappers to satisfy the expected OCaml types.
+
+My first PR was merged. Yayyy! 🎉
+
+### **Week 1: Where do I begin?\!**
+
+With so many applicants, getting an issue assigned was a challenge in itself. Alongside completing the project prerequisites, I was learning OCaml and trying to understand an unfamiliar codebase.
+
+Once I received an issue, though, I was at-it!
+
+### Week 2: Why not have fun while I contribute?
+
+Time was ticking, and there were only so many good first issues available. However, [Issue #47](https://github.com/geocaml/ocaml-tiff/issues/47), which involved testing real-world TIFF files, was open for everyone to explore.
+
+I was gradually understanding how the library reads, decodes, encodes, writes, and processes image data. There was so much to explore!
+
+Week 1 was overwhelming due to all the above reasons. By week 2, I decided to shift my perspective:
+
+> You have received this chance to officially be in the Contribution Period. So, you should have fun while you contribute.
+
+Rather than wondering about the outcome of my application, I wanted to enjoy the opportunity, get my hands dirty, and see how far I could soar!
+
+I also enjoyed welcoming new contributors on Zulip, encouraging fellow applicants when they felt stuck, helping them locate unassigned issues and sharing resources on OCaml, geospatial concepts and image analysis.
+
+I collated some of these resources and my learnings in my first OCaml blog: [Do you want to go on a camel-ride to explore the world of OCaml?](https://jyoti-bhogal.github.io/about-me/blog/2026-10-23_ocaml_blog_1/)
+
+## **Some of my proudest contributions**
+
+As I kept at-it, I experienced one of my proudest achievements: [Issue #81](https://github.com/geocaml/ocaml-tiff/issues/81) and its corresponding [PR #106](https://github.com/geocaml/ocaml-tiff/pull/106).
+
+The one line of encouragement at the end of the PR from my mentor left me energised for the rest of the contribution period:
+
+![](Blog_1_image_GH_PR_mentor_comment_2.png)
+
+This helped me focus much better on the newer issues that I would work on during the two more weeks to go\!
+
+Have you ever encountered an error message that tells you something went wrong, but leaves you wondering what exactly went wrong?
+
+OCaml-TIFF used some customised and some generic exceptions in several places. This increased the size of the codebase quite a bit, while also making error reporting repetitive code that needs to be added for each new function defined. While investigating how to improve this, I learnt more about OCaml's type system, exceptions, pattern matching and the different ways errors can be represented.
+
+My PR proposed a centralised `Error` module with a custom exception, `Tiff_error`, to distinguish between incorrect arguments, unsupported features, malformed files and internal errors, with support for threading through the function filename optionally.
+
+Working through the implementation, incorporating feedback, and writing regression tests helped me appreciate how much thought goes into designing errors that are useful to both users and developers.
+
+I have written more about this experience in my second OCaml blog: [Don’t Fear the Error: It’s Trying to Tell You Something!](https://jyoti-bhogal.github.io/about-me/blog/2026-11-05_ocaml_blog_2/)
+
+Some of the contributions I am particularly proud of include:
+
+* Identifying and fixing the local build failure through my first merged [PR #94](https://github.com/geocaml/ocaml-tiff/pull/94).  
+* Developing a structured error reporting implementation through [PR #106](https://github.com/geocaml/ocaml-tiff/pull/106).  
+* Working towards improving contributor documentation through [PR #107](https://github.com/geocaml/ocaml-tiff/pull/107).  
+* Investigating inline `SHORT` values in TIFF and BigTIFF files and developing regression tests to explore different storage and byte-order scenarios, with follow-up work continuing beyond the contribution period through [PR #139](https://github.com/geocaml/ocaml-tiff/pull/139).
+
+Coming from a Statistics background, where I have often worked with image and geospatial data, it was fascinating to explore what happens at the software level before those data become available for analysis!
+
+## My two most-referred-to OCaml learning resources
+
+1. [Real World OCaml](https://dev.realworldocaml.org/)
+
+I find this book particularly useful for connecting OCaml concepts with their practical applications while exploring the codebase.
+
+2. [OCaml Programming: Correct + Efficient + Beautiful](https://cs3110.github.io/textbook/cover.html)
+
+The Cornell University textbook by Michael Ryan Clarkson and contributors, alongside his [YouTube lecture series](https://youtube.com/playlist?list=PLre5AT9JnKShBOPeuiD9b-I4XROIJhkIU), helps me understand the foundations of OCaml and functional programming. I enjoy referring to the videos and the corresponding textbook sections together.
+
+## What do I expect from my Outreachy internship?
+
+Over the coming three months, some of the potential areas of work include:
+
+1. Clearing the backlog of good first issues, including extending compression support for reading and writing TIFF files.  
+2. Continuing to test the library using real-world GeoTIFF files.  
+3. Improving and testing support for reading tiled GeoTIFFs.  
+4. Exploring the development of a command-line utility similar to `tiffinfo` for inspecting and debugging TIFF files.
+
+I am particularly excited to deepen my understanding of OCaml, functional programming, systems programming and binary file formats, while improving my geospatial analysis, software engineering, and regression-testing skills.
+
+I look forward to learning through constructive code reviews, engaging with the OCaml and Outreachy communities, and contributing to open-source software that can support research and geospatial applications.
+
+## Want to know more?
+
+Please go ahead and read what catches your eye!
+
+* [Do you want to go on a camel-ride to explore the world of OCaml?](https://jyoti-bhogal.github.io/about-me/blog/2026-10-23_ocaml_blog_1/)  
+* [Don’t Fear the Error: It’s Trying to Tell You Something!](https://jyoti-bhogal.github.io/about-me/blog/2026-11-05_ocaml_blog_2/)  
+* [Beyond the Pixels: What a TIFF File Taught Me About Code](https://jyoti-bhogal.github.io/about-me/blog/2026-11-13_ocaml_blog_3/)
+
+## A big thank you!
+
+I am grateful to my mentor, Patrick Ferris, and the OCaml community coordinators, Anil Madhavapeddy and Sonja Heinze, for their trust in me and for giving me this opportunity to contribute meaningfully to the project.
+
+A big thank you to the Outreachy team, including Omotola E. Omotayo, Sage Sharp, Anna e só, and all the other organisers who make this programme possible.
+
+I would also like to thank previous Outreachy interns whose blogs helped me understand the programme and the community.
+
+## A little message for future Outreachy applicants and open-source enthusiasts
+
+To future Outreachy applicants and anyone exploring an unfamiliar programming language or open-source codebase, don't let the uncertainty of the outcome overshadow the opportunity you have received to learn and contribute.
+
+Some of my happiest moments during the contribution period came from understanding something that had puzzled me, receiving encouraging feedback, and helping a fellow contributor.
+
+So, get your hands dirty, ask questions, take notes (perhaps not as many as I do!) and have fun while you contribute. You never know what interesting technical puzzles, wonderful people or even crochet (or any other art) projects might come your way!
+
+And with that, my camel ride continues! 🐪  
+Stay tuned for the next blog, where I share more about my Internship experience!
+
+![](https://media.giphy.com/media/yKcX2ZyoREYc5iYP1r/giphy.gif)
+
+
+## Get In Touch:
+
+**Email:** [bhogaljyoti1@gmail.com](mailto:bhogaljyoti1@gmail.com)   
+**LinkedIn:** [jyoti-bhogal](http://www.linkedin.com/in/jyoti-bhogal)  
+**GitHub:** [jyoti-bhogal](https://github.com/jyoti-bhogal)   
+**Mastodon:** [jyoti_bhogal](https://mastodon.social/@jyoti_bhogal)
+
+**Bluesky:** [jyoti-bhogal.bsky.social](https://bsky.app/profile/jyoti-bhogal.bsky.social)
+
+**Website:** https://jyoti-bhogal.github.io/about-me/index.html
+
