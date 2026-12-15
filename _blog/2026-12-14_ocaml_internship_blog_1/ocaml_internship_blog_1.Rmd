@@ -86,7 +86,7 @@ I investigated the problem, reported it as [Issue #93](https://github.com/geocam
 
 My first PR was merged. Yayyy! 🎉
 
-### **Week 1: Where do I begin?\!**
+### Week 1: Where do I begin?!
 
 With so many applicants, getting an issue assigned was a challenge in itself. Alongside completing the project prerequisites, I was learning OCaml and trying to understand an unfamiliar codebase.
 
