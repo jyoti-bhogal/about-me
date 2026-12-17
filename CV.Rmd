@@ -17,7 +17,17 @@ knitr::opts_chunk$set(echo = FALSE)
 **Time Zone:** IST (UTC+5:30 hours)  
 
 # **RELEVANT WORK EXPERIENCE**
-#### **Incubation Fellow (RSE Asia), OLS (formerly Open Life Science),** January 2026 \- Present
+
+#### **Outreachy Intern, OCaml Community,** December 2026 - March 2027
+
+* Improved TIFF Support for OCaml’s Geospatial Libraries.
+* Clearing the backlog of "good first issues", this includes adding support for various compression algorithms both for reading and writing TIFF files.
+* Continuing to test the library on real world GeoTIFFs.
+* Add support for the reading tiled GeoTIFFs.
+* Build a command line tool similar to `tiffinfo` for debugging TIFF files.
+* **Software Tools:** OCaml language, VS Code, git, GitHub
+
+#### **Incubation Fellow (RSE Asia), OLS (formerly Open Life Science),** January 2026 - Decemeber 2026
 
 * Migrate RSE Asia website to new web framework and theme
 * Ongoing maintenance of the RSE Asia website
